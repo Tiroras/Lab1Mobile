@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Lab 1</string>
+    <string name="nameString">Gamkrelidze Timur Davidovich</string>
+    <string name="groupNameString">B23-191-1zu</string>
+
+    <string name="courseNameLabelString">Department:</string>
+    <string name="courseNameString">Software</string>
+
+    <string name="phoneLabelString">Phone:</string>
+
+    <string name="facultyLabelString">Faculty:</string>
+    <string name="facultyString">Information Technology</string>
+
+    <string name="appLinkError">Could not find an application to open the link</string>
+
+    <string name="meDescription">Photo of me</string>
+    <string name="telegramBtnDescription">Link to Telegram</string>
+    <string name="vkBtnDescription">Link to VK</string>
+    <string name="phoneDescription">Call phone number</string>
+    <string name="emailDescription">Write a letter by email</string>
+</resources>
