@@ -1,0 +1,210 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg">
+
+    <ImageView
+        android:id="@+id/imageView"
+        android:layout_width="203dp"
+        android:layout_height="317dp"
+        android:layout_marginStart="@dimen/space_xxl"
+        android:layout_marginTop="@dimen/min_height"
+        android:contentDescription="@string/meDescription"
+        android:src="@drawable/me"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/infoBlock"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="19dp"
+        android:layout_marginTop="@dimen/min_height"
+        android:layout_marginEnd="@dimen/space_xl"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="1.0"
+        app:layout_constraintStart_toEndOf="@id/imageView"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <androidx.constraintlayout.widget.Guideline
+            android:id="@+id/guidelineCol"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            app:layout_constraintGuide_percent="0.32" />
+
+        <TextView
+            android:id="@+id/nameTextView"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:paddingVertical="@dimen/space_xs"
+            android:text="@string/nameString"
+            android:textColor="@color/text_primary"
+            android:textSize="@dimen/text_name"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/groupTextView"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:paddingVertical="@dimen/space_xs"
+            android:text="@string/groupNameString"
+            android:textColor="@color/text_primary"
+            android:textSize="@dimen/text_name"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/nameTextView" />
+
+        <TextView
+            android:id="@+id/facultyLabelTextView"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:gravity="end|center_vertical"
+            android:importantForAccessibility="no"
+            android:minHeight="@dimen/min_height"
+            android:paddingEnd="@dimen/space_m"
+            android:text="@string/facultyLabelString"
+            android:textColor="@color/text_secondary"
+            android:textSize="@dimen/text_value"
+            app:layout_constraintEnd_toStartOf="@id/guidelineCol"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/groupTextView" />
+
+        <TextView
+            android:id="@+id/facultyTextView"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:gravity="start|center_vertical"
+            android:minHeight="@dimen/min_height"
+            android:text="@string/facultyString"
+            android:textColor="@color/text_secondary"
+            android:textSize="@dimen/text_value"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="@id/guidelineCol"
+            app:layout_constraintTop_toTopOf="@id/facultyLabelTextView" />
+
+        <TextView
+            android:id="@+id/courseLabelTextView"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:gravity="end|center_vertical"
+            android:importantForAccessibility="no"
+            android:minHeight="@dimen/min_height"
+            android:paddingEnd="@dimen/space_m"
+            android:text="@string/courseNameLabelString"
+            android:textColor="@color/text_secondary"
+            android:textSize="@dimen/text_value"
+            app:layout_constraintEnd_toStartOf="@id/guidelineCol"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/facultyLabelTextView" />
+
+        <TextView
+            android:id="@+id/courseTextView"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:gravity="start|center_vertical"
+            android:minHeight="@dimen/min_height"
+            android:text="@string/courseNameString"
+            android:textColor="@color/text_secondary"
+            android:textSize="@dimen/text_value"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="@id/guidelineCol"
+            app:layout_constraintTop_toTopOf="@id/courseLabelTextView" />
+
+        <TextView
+            android:id="@+id/phoneLabelTextView"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:gravity="end|center_vertical"
+            android:importantForAccessibility="no"
+            android:minHeight="@dimen/min_height"
+            android:paddingEnd="@dimen/space_m"
+            android:text="@string/phoneLabelString"
+            android:textColor="@color/text_secondary"
+            android:textSize="@dimen/text_value"
+            app:layout_constraintEnd_toStartOf="@id/guidelineCol"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/courseLabelTextView" />
+
+        <TextView
+            android:id="@+id/phoneTextView"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:clickable="true"
+            android:contentDescription="@string/phoneDescription"
+            android:focusable="true"
+            android:gravity="start|center_vertical"
+            android:minHeight="@dimen/min_height"
+            android:text="@string/phoneString"
+            android:textColor="@color/text_secondary"
+            android:textSize="@dimen/text_value"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="@id/guidelineCol"
+            app:layout_constraintTop_toTopOf="@id/phoneLabelTextView" />
+
+        <TextView
+            android:id="@+id/emailLabelTextView"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:gravity="end|center_vertical"
+            android:importantForAccessibility="no"
+            android:minHeight="@dimen/min_height"
+            android:paddingEnd="@dimen/space_m"
+            android:text="@string/emailLabelString"
+            android:textColor="@color/text_secondary"
+            android:textSize="@dimen/text_value"
+            app:layout_constraintEnd_toStartOf="@id/guidelineCol"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/phoneLabelTextView" />
+
+        <TextView
+            android:id="@+id/emailTextView"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:clickable="true"
+            android:contentDescription="@string/emailDescription"
+            android:focusable="true"
+            android:gravity="start|center_vertical"
+            android:minHeight="@dimen/min_height"
+            android:text="@string/email"
+            android:textColor="@color/text_secondary"
+            android:textSize="@dimen/text_value"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="@id/guidelineCol"
+            app:layout_constraintTop_toTopOf="@id/emailLabelTextView" />
+
+        <ImageButton
+            android:id="@+id/vkButton"
+            android:layout_width="@dimen/icon_size"
+            android:layout_height="@dimen/icon_size"
+            android:layout_marginTop="@dimen/space_s"
+            android:contentDescription="@string/vkBtnDescription"
+            android:src="@drawable/vk"
+            app:layout_constraintEnd_toStartOf="@id/telegramButton"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/emailLabelTextView" />
+
+        <ImageButton
+            android:id="@+id/telegramButton"
+            android:layout_width="@dimen/icon_size"
+            android:layout_height="@dimen/icon_size"
+            android:layout_marginStart="@dimen/space_s"
+            android:layout_marginTop="@dimen/space_s"
+            android:contentDescription="@string/telegramBtnDescription"
+            android:src="@drawable/telegram"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@id/vkButton"
+            app:layout_constraintTop_toBottomOf="@id/emailLabelTextView" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

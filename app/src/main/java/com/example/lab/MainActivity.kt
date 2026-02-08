@@ -1,47 +1,52 @@
 package com.example.lab
 
+import android.annotation.SuppressLint
+import android.content.Intent
+import android.net.Uri
 import android.os.Bundle
+import android.util.Log
+import android.widget.ImageButton
+import android.widget.TextView
+import android.widget.Toast
 import androidx.activity.ComponentActivity
-import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
-import androidx.compose.foundation.layout.fillMaxSize
-import androidx.compose.foundation.layout.padding
-import androidx.compose.material3.Scaffold
-import androidx.compose.material3.Text
-import androidx.compose.runtime.Composable
-import androidx.compose.ui.Modifier
-import androidx.compose.ui.tooling.preview.Preview
-import com.example.lab.ui.theme.LabTheme
+import androidx.core.net.toUri
+
 
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
-        setContent {
-            LabTheme {
-                Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
-                    Greeting(
-                        name = "Android",
-                        modifier = Modifier.padding(innerPadding)
-                    )
-                }
-            }
+        setContentView(R.layout.activity_main)
+
+        val btnTelegram = findViewById<ImageButton>(R.id.telegramButton)
+        val btnVk = findViewById<ImageButton>(R.id.vkButton)
+        val tvPhone = findViewById<TextView>(R.id.phoneTextView)
+        val tvEmail = findViewById<TextView>(R.id.emailTextView)
+
+        btnTelegram.setOnClickListener {
+            openUri(getString(R.string.telegramUrl))
+        }
+        btnVk.setOnClickListener {
+            openUri(getString(R.string.vkUrl))
+        }
+        tvPhone.setOnClickListener {
+            val phone = getString(R.string.phoneString)
+            openUri("tel:$phone")
+        }
+        tvEmail.setOnClickListener {
+            val email = getString(R.string.email)
+            openUri("mailto:$email")
         }
     }
-}
 
-@Composable
-fun Greeting(name: String, modifier: Modifier = Modifier) {
-    Text(
-        text = "Hello $name!",
-        modifier = modifier
-    )
-}
-
-@Preview(showBackground = true)
-@Composable
-fun GreetingPreview() {
-    LabTheme {
-        Greeting("Android")
+    @SuppressLint("QueryPermissionsNeeded")
+    private fun openUri(uri: String) {
+        val intent = Intent(Intent.ACTION_VIEW, uri.toUri())
+        if (intent.resolveActivity(packageManager) != null) {
+            startActivity(intent)
+        } else {
+            Toast.makeText(this, R.string.appLinkError, Toast.LENGTH_SHORT).show()
+        }
     }
 }

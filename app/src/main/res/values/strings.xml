@@ -1,3 +1,28 @@
 <resources>
-    <string name="app_name">Lab</string>
+    <string name="app_name">Lab 1</string>
+    <string name="nameString" />
+    <string name="groupNameString" />
+
+    <string name="facultyLabelString" />
+    <string name="facultyString" />
+
+    <string name="courseNameLabelString" />
+    <string name="courseNameString" />
+
+    <string name="emailLabelString" translatable="false">Email</string>
+    <string name="email" translatable="false">shnyrusa@gmail.com</string>
+
+    <string name="phoneLabelString" />
+    <string name="phoneString" translatable="false">+79127485878</string>
+
+    <string name="vkUrl" translatable="false">https://vk.com/t.gamkrelidze</string>
+    <string name="telegramUrl" translatable="false">https://t.me/LondosW</string>
+
+    <string name="appLinkError" />
+
+    <string name="meDescription" />
+    <string name="telegramBtnDescription" />
+    <string name="vkBtnDescription" />
+    <string name="phoneDescription" />
+    <string name="emailDescription" />
 </resources>

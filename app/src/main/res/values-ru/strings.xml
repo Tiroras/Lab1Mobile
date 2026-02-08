@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Лабораторная 1</string>
+    <string name="nameString">Гамкрелидзе Тимур Давидович</string>
+    <string name="groupNameString">Б23–191–1зу</string>
+
+    <string name="courseNameLabelString">Кафедра:</string>
+    <string name="courseNameString">Программное обеспечение</string>
+
+    <string name="phoneLabelString">Телефон:</string>
+
+    <string name="facultyLabelString">Факультет:</string>
+    <string name="facultyString">Информационные технологии</string>
+
+    <string name="appLinkError">Не удалось найти приложение для открытия ссылки</string>
+
+    <string name="meDescription">Фото меня</string>
+    <string name="telegramBtnDescription">Ссылка на телеграм</string>
+    <string name="vkBtnDescription">Ссылка на вк</string>
+    <string name="phoneDescription">Позвонить по номеру телефона</string>
+    <string name="emailDescription">Написать письмо на электронную почту</string>
+</resources>
