@@ -1,3 +1,64 @@
 <resources>
-    <string name="app_name">Lab</string>
+    <string name="app_name">Город Самара</string>
+
+    <string name="nav_home">Главная</string>
+    <string name="nav_categories">Категории</string>
+    <string name="nav_routes">Маршруты</string>
+    <string name="nav_favorites">Избранное</string>
+
+    <string name="title_city">Город %1$s</string>
+    <string name="title_categories">Категории</string>
+    <string name="title_routes">Маршруты</string>
+    <string name="title_favorites">Избранное</string>
+    <string name="title_about">О приложении</string>
+    <string name="title_settings">Настройки</string>
+    <string name="title_category_default">Категория</string>
+    <string name="title_detail_default">Детали</string>
+
+    <string name="cd_back">Назад</string>
+    <string name="cd_open_menu">Открыть меню</string>
+
+    <string name="msg_category_not_found_title">Категория не найдена</string>
+    <string name="msg_category_not_found_text">Попробуйте выбрать раздел из бокового меню.</string>
+    <string name="msg_detail_unavailable_title">Детали недоступны</string>
+    <string name="msg_detail_unavailable_text">Эта рекомендация не найдена. Откройте список заново.</string>
+
+    <string name="drawer_header">Самара: путеводитель</string>
+    <string name="drawer_section_categories">Категории</string>
+    <string name="drawer_about">О приложении</string>
+    <string name="drawer_settings">Настройки</string>
+
+    <string name="home_heading">Чем заняться в %1$s</string>
+    <string name="home_subheading">Выберите категорию или откройте подборку рекомендованных мест.</string>
+    <string name="home_section_categories">Категории</string>
+    <string name="home_section_popular">Популярные места</string>
+
+    <string name="categories_overview_title">Категории рекомендаций</string>
+    <string name="categories_overview_subtitle">Откройте раздел, чтобы увидеть список мест и деталей.</string>
+
+    <string name="category_subtitle">Подборка мест в категории "%1$s".</string>
+
+    <string name="favorites_title">Избранные рекомендации</string>
+    <string name="favorites_subtitle">Подборка мест, которые часто выбирают студенты для прогулок после пар.</string>
+
+    <string name="routes_title">Готовые маршруты по %1$s</string>
+    <string name="routes_subtitle">Короткие планы на день для разных сценариев.</string>
+    <string name="route_1">Маршрут 1: Набережная -&gt; Струковский сад -&gt; Ужин в Volga Grill</string>
+    <string name="route_2">Маршрут 2: Кофейня утром -&gt; МЕГА Самара -&gt; Вечерняя прогулка у Волги</string>
+    <string name="route_3">Маршрут 3: С детьми: Галилео -&gt; Фудкорт в ТК Гудок -&gt; Парк Гагарина</string>
+    <string name="route_4">Маршрут 4: Исторический центр -&gt; Ботанический сад -&gt; Кофейня на набережной</string>
+
+    <string name="detail_category">Категория: %1$s</string>
+    <string name="detail_why_visit">Почему стоит посетить</string>
+    <string name="detail_tip">Совет: планируйте посещение в непиковые часы, чтобы избежать очередей.</string>
+
+    <string name="about_text">Приложение &quot;Город&quot; помогает быстро выбрать, куда сходить в Самаре: кофейни, рестораны, парки, семейные локации и торговые центры.</string>
+
+    <string name="settings_subtitle">Демонстрационный экран системных параметров приложения.</string>
+    <string name="settings_notify_events_title">Уведомления о событиях</string>
+    <string name="settings_notify_events_subtitle">Показывать афишу и новые рекомендации</string>
+    <string name="settings_compact_mode_title">Компактный режим карточек</string>
+    <string name="settings_compact_mode_subtitle">Уплотнить списки для небольших экранов</string>
+
+    <string name="format_category_description">%1$s: %2$s</string>
 </resources>
