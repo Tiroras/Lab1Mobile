@@ -1,5 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-
-    <style name="Theme.Lab" parent="android:Theme.Material.Light.NoActionBar" />
+    <style name="Theme.Lab" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/aviation_background</item>
+        <item name="android:statusBarColor">@color/aviation_primary</item>
+        <item name="android:navigationBarColor">@color/aviation_background</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
 </resources>

@@ -1,10 +1,27 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="purple_200">#FFBB86FC</color>
-    <color name="purple_500">#FF6200EE</color>
-    <color name="purple_700">#FF3700B3</color>
-    <color name="teal_200">#FF03DAC5</color>
-    <color name="teal_700">#FF018786</color>
-    <color name="black">#FF000000</color>
-    <color name="white">#FFFFFFFF</color>
+    <color name="aviation_primary">#6A1B9A</color>
+    <color name="aviation_on_primary">#FFFFFFFF</color>
+    <color name="aviation_primary_container">#F0D9FF</color>
+    <color name="aviation_on_primary_container">#26003E</color>
+    <color name="aviation_secondary">#8E24AA</color>
+    <color name="aviation_on_secondary">#FFFFFFFF</color>
+    <color name="aviation_tertiary">#A855F7</color>
+    <color name="aviation_on_tertiary">#FFFFFF</color>
+    <color name="aviation_background">#F8F3FF</color>
+    <color name="aviation_on_background">#20142E</color>
+    <color name="aviation_surface">#FFFFFFFF</color>
+    <color name="aviation_on_surface">#231A31</color>
+    <color name="aviation_surface_variant">#EFE5F8</color>
+    <color name="aviation_on_surface_variant">#665A75</color>
+    <color name="aviation_surface_container_highest">#F5EEFB</color>
+    <color name="aviation_outline">#9A8DAA</color>
+    <color name="aviation_outline_variant">#D9CCE7</color>
+    <color name="aviation_error">#B3261E</color>
+    <color name="aviation_on_error">#FFFFFFFF</color>
+    <color name="aviation_error_container">#F9DEDC</color>
+    <color name="aviation_on_error_container">#410E0B</color>
+    <color name="aviation_favorite">#D946EF</color>
+    <color name="aviation_top_gradient_start">#6A1B9A</color>
+    <color name="aviation_top_gradient_end">#B455FF</color>
 </resources>

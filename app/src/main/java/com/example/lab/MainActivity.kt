@@ -4,44 +4,38 @@ import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
-import androidx.compose.foundation.layout.fillMaxSize
-import androidx.compose.foundation.layout.padding
-import androidx.compose.material3.Scaffold
-import androidx.compose.material3.Text
-import androidx.compose.runtime.Composable
-import androidx.compose.ui.Modifier
-import androidx.compose.ui.tooling.preview.Preview
+import androidx.activity.viewModels
+import androidx.compose.runtime.getValue
+import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import com.example.lab.ui.main.FlightSearchScreen
+import com.example.lab.ui.main.MainViewModel
+import com.example.lab.ui.main.MainViewModelFactory
 import com.example.lab.ui.theme.LabTheme
 
 class MainActivity : ComponentActivity() {
+    private val viewModel: MainViewModel by viewModels {
+        val application = application as FlightSearchApplication
+        MainViewModelFactory(
+            flightSearchRepository = application.flightSearchRepository,
+            searchPreferencesRepository = application.searchPreferencesRepository
+        )
+    }
+
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
         setContent {
             LabTheme {
-                Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
-                    Greeting(
-                        name = "Android",
-                        modifier = Modifier.padding(innerPadding)
-                    )
-                }
+                val uiState by viewModel.uiState.collectAsStateWithLifecycle()
+                FlightSearchScreen(
+                    uiState = uiState,
+                    onQueryChanged = viewModel::onQueryChanged,
+                    onSearchRequested = viewModel::onSearchRequested,
+                    onClearSearch = viewModel::onClearSearch,
+                    onAirportSelected = viewModel::onAirportSelected,
+                    onFavoriteToggle = viewModel::onFavoriteToggle
+                )
             }
         }
-    }
-}
-
-@Composable
-fun Greeting(name: String, modifier: Modifier = Modifier) {
-    Text(
-        text = "Hello $name!",
-        modifier = modifier
-    )
-}
-
-@Preview(showBackground = true)
-@Composable
-fun GreetingPreview() {
-    LabTheme {
-        Greeting("Android")
     }
 }

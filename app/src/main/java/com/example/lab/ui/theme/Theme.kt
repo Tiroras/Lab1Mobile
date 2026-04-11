@@ -1,58 +1,40 @@
 package com.example.lab.ui.theme
 
-import android.app.Activity
-import android.os.Build
-import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.darkColorScheme
-import androidx.compose.material3.dynamicDarkColorScheme
-import androidx.compose.material3.dynamicLightColorScheme
 import androidx.compose.material3.lightColorScheme
 import androidx.compose.runtime.Composable
-import androidx.compose.ui.platform.LocalContext
-
-private val DarkColorScheme = darkColorScheme(
-    primary = Purple80,
-    secondary = PurpleGrey80,
-    tertiary = Pink80
-)
-
-private val LightColorScheme = lightColorScheme(
-    primary = Purple40,
-    secondary = PurpleGrey40,
-    tertiary = Pink40
-
-    /* Other default colors to override
-    background = Color(0xFFFFFBFE),
-    surface = Color(0xFFFFFBFE),
-    onPrimary = Color.White,
-    onSecondary = Color.White,
-    onTertiary = Color.White,
-    onBackground = Color(0xFF1C1B1F),
-    onSurface = Color(0xFF1C1B1F),
-    */
-)
+import androidx.compose.ui.res.colorResource
+import com.example.lab.R
 
 @Composable
-fun LabTheme(
-    darkTheme: Boolean = isSystemInDarkTheme(),
-    // Dynamic color is available on Android 12+
-    dynamicColor: Boolean = true,
-    content: @Composable () -> Unit
-) {
-    val colorScheme = when {
-        dynamicColor && Build.VERSION.SDK_INT >= Build.VERSION_CODES.S -> {
-            val context = LocalContext.current
-            if (darkTheme) dynamicDarkColorScheme(context) else dynamicLightColorScheme(context)
-        }
-
-        darkTheme -> DarkColorScheme
-        else -> LightColorScheme
-    }
+fun LabTheme(content: @Composable () -> Unit) {
+    val colorScheme = lightColorScheme(
+        primary = colorResource(R.color.aviation_primary),
+        onPrimary = colorResource(R.color.aviation_on_primary),
+        primaryContainer = colorResource(R.color.aviation_primary_container),
+        onPrimaryContainer = colorResource(R.color.aviation_on_primary_container),
+        secondary = colorResource(R.color.aviation_secondary),
+        onSecondary = colorResource(R.color.aviation_on_secondary),
+        tertiary = colorResource(R.color.aviation_tertiary),
+        onTertiary = colorResource(R.color.aviation_on_tertiary),
+        background = colorResource(R.color.aviation_background),
+        onBackground = colorResource(R.color.aviation_on_background),
+        surface = colorResource(R.color.aviation_surface),
+        onSurface = colorResource(R.color.aviation_on_surface),
+        surfaceVariant = colorResource(R.color.aviation_surface_variant),
+        onSurfaceVariant = colorResource(R.color.aviation_on_surface_variant),
+        outline = colorResource(R.color.aviation_outline),
+        outlineVariant = colorResource(R.color.aviation_outline_variant),
+        error = colorResource(R.color.aviation_error),
+        onError = colorResource(R.color.aviation_on_error),
+        errorContainer = colorResource(R.color.aviation_error_container),
+        onErrorContainer = colorResource(R.color.aviation_on_error_container)
+    )
+    val typography = appTypography()
 
     MaterialTheme(
         colorScheme = colorScheme,
-        typography = Typography,
+        typography = typography,
         content = content
     )
 }
