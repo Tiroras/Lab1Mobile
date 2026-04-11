@@ -1,3 +1,31 @@
 <resources>
-    <string name="app_name">Lab</string>
+    <string name="app_name">Lab 5</string>
+    <string name="hero_title">Поиск рейсов</string>
+    <string name="search_label">Поиск аэропорта вылета</string>
+    <string name="search_field_label">Код IATA или название</string>
+    <string name="search_hint">Например, OPO или Stockholm</string>
+    <string name="search_button">Найти</string>
+    <string name="clear_button">Очистить</string>
+    <string name="clear_search_content_description">Очистить поиск</string>
+    <string name="favorites_title">Избранные рейсы</string>
+    <string name="results_title">Рейсы из %1$s</string>
+    <string name="search_prompt_title">Выберите аэропорт</string>
+    <string name="search_prompt_description">Введите код IATA или название аэропорта, затем выберите подсказку или нажмите кнопку «Найти».</string>
+    <string name="search_not_found">Аэропорт не найден. Уточните код IATA или название.</string>
+    <string name="no_favorites_title">Избранных рейсов пока нет</string>
+    <string name="no_favorites_description">Отметьте маршрут сердечком, и он появится здесь, когда поле поиска станет пустым.</string>
+    <string name="no_results_title">Рейсы не найдены</string>
+    <string name="no_results_description">Для аэропорта %1$s сейчас нет доступных рейсов.</string>
+    <string name="database_error_title">Ошибка чтения базы данных</string>
+    <string name="database_error_description">Не удалось получить данные. Повторите попытку позже.</string>
+    <string name="add_to_favorites">Добавить в избранное</string>
+    <string name="remove_from_favorites">Удалить из избранного</string>
+    <string name="route_label">%1$s → %2$s</string>
+    <string name="arrival_airport_label">Прибытие: %1$s — %2$s</string>
+    <string name="departure_airport_label">Вылет: %1$s — %2$s</string>
+    <string name="flight_number_label">Рейс %1$s</string>
+    <string name="flight_time_label">%1$s — %2$s</string>
+    <string name="airport_code_name_label">%1$s — %2$s</string>
+    <string name="airport_passengers_label">Пассажиропоток: %1$d</string>
+    <string name="loading_label">Загружаем данные о рейсах…</string>
 </resources>

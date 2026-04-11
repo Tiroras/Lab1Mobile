@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="screen_padding">20dp</dimen>
+    <dimen name="screen_bottom_padding">28dp</dimen>
+    <dimen name="list_item_spacing">16dp</dimen>
+    <dimen name="section_spacing">14dp</dimen>
+    <dimen name="button_spacing">12dp</dimen>
+    <dimen name="small_spacing">8dp</dimen>
+    <dimen name="extra_small_spacing">4dp</dimen>
+    <dimen name="icon_text_spacing">8dp</dimen>
+    <dimen name="card_corner_radius">24dp</dimen>
+    <dimen name="card_inner_padding">18dp</dimen>
+    <dimen name="card_elevation">4dp</dimen>
+    <dimen name="hero_corner_radius">30dp</dimen>
+    <dimen name="hero_padding">24dp</dimen>
+    <dimen name="hero_content_top_padding">8dp</dimen>
+    <dimen name="hero_icon_size">42dp</dimen>
+    <dimen name="suggestion_corner_radius">20dp</dimen>
+    <dimen name="suggestion_padding">16dp</dimen>
+    <dimen name="meta_corner_radius">18dp</dimen>
+    <dimen name="meta_padding">14dp</dimen>
+    <dimen name="inline_icon_size">18dp</dimen>
+    <dimen name="loading_indicator_size">24dp</dimen>
+    <dimen name="search_actions_breakpoint">340dp</dimen>
+
+    <dimen name="typography_headline_small_font_size">30sp</dimen>
+    <dimen name="typography_headline_small_line_height">34sp</dimen>
+
+    <dimen name="typography_title_large_font_size">22sp</dimen>
+    <dimen name="typography_title_large_line_height">28sp</dimen>
+
+    <dimen name="typography_title_medium_font_size">18sp</dimen>
+    <dimen name="typography_title_medium_line_height">24sp</dimen>
+
+    <dimen name="typography_body_large_font_size">16sp</dimen>
+    <dimen name="typography_body_large_line_height">24sp</dimen>
+
+    <dimen name="typography_body_medium_font_size">14sp</dimen>
+    <dimen name="typography_body_medium_line_height">20sp</dimen>
+
+    <dimen name="typography_body_small_font_size">12sp</dimen>
+    <dimen name="typography_body_small_line_height">18sp</dimen>
+
+    <dimen name="typography_label_large_font_size">13sp</dimen>
+    <dimen name="typography_label_large_line_height">16sp</dimen>
+    <dimen name="typography_label_large_letter_spacing">0.4sp</dimen>
+</resources>
