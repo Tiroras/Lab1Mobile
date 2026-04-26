@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="@dimen/card_spacing">
+
+    <com.google.android.material.card.MaterialCardView
+        android:id="@+id/cityCard"
+        style="@style/Widget.Lab.CityCard"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:clickable="true"
+        android:focusable="true"
+        android:foreground="?attr/selectableItemBackground">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="@dimen/city_card_padding">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:id="@+id/cityName"
+                    style="@style/TextAppearance.Lab.CityName"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    tools:text="Москва" />
+
+                <ImageButton
+                    android:id="@+id/deleteButton"
+                    style="@style/Widget.Lab.DeleteButton"
+                    android:layout_width="@dimen/delete_button_size"
+                    android:layout_height="@dimen/delete_button_size"
+                    android:contentDescription="@string/action_delete_city"
+                    android:src="@drawable/ic_delete"
+                    android:visibility="gone"
+                    tools:visibility="visible" />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/cityMeta"
+                style="@style/TextAppearance.Lab.CityMeta"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/inner_spacing_small"
+                android:visibility="gone"
+                tools:text="Координаты: 55.75 / 37.61 • Europe/Moscow"
+                tools:visibility="visible" />
+
+            <TextView
+                android:id="@+id/stateText"
+                style="@style/TextAppearance.Lab.State"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/inner_spacing_medium"
+                tools:text="Загрузка прогноза..." />
+
+            <LinearLayout
+                android:id="@+id/contentGroup"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/inner_spacing_medium"
+                android:orientation="vertical"
+                android:visibility="gone"
+                tools:visibility="visible">
+
+                <TextView
+                    android:id="@+id/currentTemperature"
+                    style="@style/TextAppearance.Lab.CurrentTemperature"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    tools:text="+12°C" />
+
+                <TextView
+                    android:id="@+id/currentSummary"
+                    style="@style/TextAppearance.Lab.Body"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/inner_spacing_small"
+                    android:drawablePadding="@dimen/summary_icon_padding"
+                    android:gravity="center_vertical"
+                    tools:text="Ясно • обновлено 17 апр, 14:00" />
+
+                <TextView
+                    android:id="@+id/currentDetails"
+                    style="@style/TextAppearance.Lab.Body"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/inner_spacing_small"
+                    tools:text="Ощущается как +10°C • ветер 14 км/ч" />
+            </LinearLayout>
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+
+</FrameLayout>

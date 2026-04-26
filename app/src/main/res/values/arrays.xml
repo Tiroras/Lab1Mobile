@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="default_city_display_names">
+        <item>Москва</item>
+        <item>Ижевск</item>
+        <item>Владивосток</item>
+        <item>Омск</item>
+    </string-array>
+
+    <string-array name="default_city_query_names">
+        <item>Moscow</item>
+        <item>Izhevsk</item>
+        <item>Vladivostok</item>
+        <item>Omsk</item>
+    </string-array>
+
+    <string-array name="default_city_country_codes">
+        <item>RU</item>
+        <item>RU</item>
+        <item>RU</item>
+        <item>RU</item>
+    </string-array>
+</resources>

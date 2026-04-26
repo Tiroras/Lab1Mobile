@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_screen"
+    android:orientation="vertical">
+
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/toolbar"
+        style="@style/Widget.Lab.Toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:navigationContentDescription="@string/action_back"
+        tools:title="Москва" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:paddingStart="@dimen/screen_padding"
+        android:paddingTop="@dimen/screen_top_padding"
+        android:paddingEnd="@dimen/screen_padding"
+        android:paddingBottom="@dimen/screen_padding">
+
+        <TextView
+            android:id="@+id/statusText"
+            style="@style/TextAppearance.Lab.Status"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            tools:text="Загружаем прогноз..." />
+
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/summaryCard"
+            style="@style/Widget.Lab.CityCard"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/card_spacing"
+            android:visibility="gone"
+            tools:visibility="visible">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="@dimen/city_card_padding">
+
+                <TextView
+                    android:id="@+id/cityName"
+                    style="@style/TextAppearance.Lab.CityName"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    tools:text="Москва" />
+
+                <TextView
+                    android:id="@+id/cityMeta"
+                    style="@style/TextAppearance.Lab.CityMeta"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/inner_spacing_small"
+                    tools:text="Координаты: 55.75 / 37.61 • Europe/Moscow" />
+
+                <TextView
+                    android:id="@+id/currentTemperature"
+                    style="@style/TextAppearance.Lab.CurrentTemperature"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/inner_spacing_medium"
+                    tools:text="+12°C" />
+
+                <TextView
+                    android:id="@+id/currentSummary"
+                    style="@style/TextAppearance.Lab.Body"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/inner_spacing_small"
+                    android:drawablePadding="@dimen/summary_icon_padding"
+                    android:gravity="center_vertical"
+                    tools:text="Ясно • обновлено 17 апр, 14:00" />
+
+                <TextView
+                    android:id="@+id/currentDetails"
+                    style="@style/TextAppearance.Lab.Body"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/inner_spacing_small"
+                    tools:text="Ощущается как +10°C • ветер 14 км/ч" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <TextView
+            android:id="@+id/forecastLabel"
+            style="@style/TextAppearance.Lab.SectionLabel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/card_spacing"
+            android:text="@string/label_forecast_title"
+            android:visibility="gone"
+            tools:visibility="visible" />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/forecastRecyclerView"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_marginTop="@dimen/inner_spacing_medium"
+            android:layout_weight="1"
+            android:clipToPadding="false"
+            android:overScrollMode="never"
+            android:paddingBottom="@dimen/recycler_bottom_padding"
+            android:visibility="gone"
+            tools:itemCount="7"
+            tools:listitem="@layout/item_daily_forecast"
+            tools:visibility="visible" />
+    </LinearLayout>
+
+</LinearLayout>
